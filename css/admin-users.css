@@ -1,0 +1,312 @@
+
+:root {
+    --bg-dark: #050b17;
+    --bg-panel: rgba(8, 16, 34, 0.9);
+    --panel-border: rgba(45, 109, 190, 0.35);
+    --text-white: #f4f7ff;
+    --text-muted: #98a7c1;
+    --accent-blue: #00d4ff;
+    --accent-blue-strong: #1f64b4;
+    --shadow: 0 20px 70px rgba(0, 0, 0, 0.32);
+    --transition: all 0.3s ease;
+    --gold: #ffd700;
+    --danger: #ff6b6b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, rgba(2, 8, 20, 0.85), rgba(2, 7, 15, 0.95)),
+                url('../html/Fondo.jpg') center center no-repeat;
+    background-size: auto;
+    background-attachment: fixed;
+    color: var(--text-white);
+}
+
+.admin-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 24px 40px 40px;
+}
+
+.top-nav {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 28px;
+    background: rgba(5, 11, 23, 0.88);
+    border: 1px solid rgba(0, 212, 255, 0.12);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(15, 58, 125, 0.6));
+    border: 1px solid rgba(0, 212, 255, 0.24);
+    color: var(--text-white);
+    font-size: 24px;
+}
+
+.brand-text h1 {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.brand-text p {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #1172ea, #00d4ff);
+    color: #071124;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(0, 212, 255, 0.18);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid rgba(0, 212, 255, 0.28);
+    color: var(--text-white);
+}
+
+.btn-outline:hover {
+    background: rgba(0, 212, 255, 0.08);
+}
+
+.btn-danger {
+    background: rgba(255, 107, 107, 0.15);
+    border: 1px solid rgba(255, 107, 107, 0.4);
+    color: #ffb4b4;
+}
+
+.btn-danger:hover {
+    background: rgba(255, 107, 107, 0.28);
+}
+
+.btn-gold {
+    background: rgba(255, 215, 0, 0.15);
+    border: 1px solid rgba(255, 215, 0, 0.35);
+    color: var(--gold);
+}
+
+.btn-gold:hover {
+    background: rgba(255, 215, 0, 0.28);
+}
+
+.admin-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.admin-header-card {
+    padding: 32px;
+    margin-bottom: 28px;
+    background: var(--bg-panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--accent-blue);
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.admin-header-card h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.admin-header-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.users-table-card {
+    padding: 24px;
+    background: var(--bg-panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+.users-table th,
+.users-table td {
+    padding: 16px 14px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.users-table th {
+    color: var(--accent-blue);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.users-table td {
+    color: var(--text-white);
+    font-size: 14px;
+}
+
+.users-table tbody tr:hover {
+    background: rgba(0, 212, 255, 0.04);
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 14px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.badge-admin {
+    background: rgba(255, 107, 107, 0.15);
+    color: #ffb4b4;
+    border: 1px solid rgba(255, 107, 107, 0.35);
+}
+
+.badge-premium {
+    background: rgba(255, 215, 0, 0.15);
+    color: var(--gold);
+    border: 1px solid rgba(255, 215, 0, 0.35);
+}
+
+.badge-user {
+    background: rgba(100, 200, 255, 0.12);
+    color: #64c8ff;
+    border: 1px solid rgba(100, 200, 255, 0.28);
+}
+
+.badge-yes {
+    background: rgba(255, 215, 0, 0.12);
+    color: var(--gold);
+    border: 1px solid rgba(255, 215, 0, 0.28);
+}
+
+.badge-no {
+    background: rgba(152, 167, 193, 0.12);
+    color: var(--text-muted);
+    border: 1px solid rgba(152, 167, 193, 0.28);
+}
+
+.actions-cell {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.actions-cell .btn {
+    padding: 8px 14px;
+    font-size: 12px;
+}
+
+.table-empty,
+.table-error {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-muted);
+}
+
+.status-message {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    font-size: 14px;
+    display: none;
+}
+
+.status-message.show {
+    display: block;
+}
+
+.status-message.success {
+    background: rgba(0, 212, 255, 0.12);
+    border: 1px solid rgba(0, 212, 255, 0.28);
+    color: #9ee8ff;
+}
+
+.status-message.error {
+    background: rgba(255, 107, 107, 0.12);
+    border: 1px solid rgba(255, 107, 107, 0.28);
+    color: #ffb4b4;
+}
+
+@media (max-width: 768px) {
+    .admin-container {
+        padding: 16px;
+    }
+
+    .top-nav {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .nav-actions {
+        width: 100%;
+    }
+}

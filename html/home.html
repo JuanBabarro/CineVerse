@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Inicio</title>
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/modal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="home-container">
+        <header class="top-nav">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>CineVerse</h1>
+                    <p>Tu universo cinematográfico</p>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="auth-login.html" class="btn btn-primary">Cerrar Sesión</a>
+            </div>
+        </header>
+
+        <main class="home-main">
+            <section class="welcome-card">
+                <div class="welcome-copy">
+                    <span class="eyebrow">Bienvenido a</span>
+                    <h2>CineVerse</h2>
+                    <p class="description">Sumérgete en tu cine favorito, explora recomendaciones y encuentra la película perfecta para tu próxima sesión.</p>
+                </div>
+                <div class="search-panel">
+                    <label class="search-label" for="searchInput">Busca tu próxima película</label>
+                    <div class="search-row">
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-search"></i>
+                            <input id="searchInput" type="search" placeholder="Buscar película, actor o género...">
+                        </div>
+                        <button class="btn btn-search">Buscar</button>
+                    </div>
+                    <div class="genre-filter">
+                        <label for="genreSelect">Filtrar por género:</label>
+                        <select id="genreSelect">
+                            <option value="">Todos los géneros</option>
+                            <option value="Acción">Acción</option>
+                            <option value="Terror">Terror</option>
+                            <option value="Suspenso">Suspenso</option>
+                            <option value="Comedia">Comedia</option>
+                            <option value="Ciencia Ficción">Ciencia Ficción</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="movies-section">
+                <div class="movies-header">
+                    <div>
+                        <p class="section-subtitle">Cartelera</p>
+                        <h3 class="section-title">Películas destacadas</h3>
+                    </div>
+                    <span class="section-note" id="resultCount">0 resultados</span>
+                </div>
+
+                <div class="movies-grid" id="moviesGrid">
+                    
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="movie-modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-poster"><span>Imagen</span></div>
+                <div class="modal-info">
+                    <div class="modal-header-row">
+                        <span class="modal-tag">Detalles</span>
+                        <span class="modal-genre" id="modalGenre">Género</span>
+                        <span class="modal-classification" id="modalClassification">Premium</span>
+                    </div>
+                    <h2 class="modal-title" id="modalTitle">Título de Película</h2>
+                    <div class="modal-meta modal-meta-top">
+                        <span class="modal-rating">8.9</span>
+                        <span class="modal-year">2025</span>
+                        <span class="modal-duration" id="modalDuration">120 min</span>
+                    </div>
+                    <div class="modal-meta modal-meta-secondary">
+                        <span class="modal-director" id="modalDirector">Director</span>
+                    </div>
+                    <div class="modal-divider"></div>
+                    <h3 class="modal-section-title">Descripción</h3>
+                    <p class="modal-description">Descripción breve de la película, su trama, género y experiencia que ofrece al usuario premium o normal.</p>
+                    <div class="modal-action">
+                        <button class="btn-view">Ver película</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="premium-modal" id="premiumModal" aria-hidden="true">
+        <div class="premium-modal-backdrop"></div>
+        <div class="premium-modal-card" role="alertdialog" aria-labelledby="premiumModalTitle">
+            <button class="premium-modal-close" aria-label="Cerrar">&times;</button>
+            <div class="premium-modal-icon">
+                <i class="fas fa-crown"></i>
+            </div>
+            <span class="eyebrow">Contenido Premium</span>
+            <h2 id="premiumModalTitle">Suscripción requerida</h2>
+            <p id="premiumModalMessage">Esta película es exclusiva para usuarios Premium.</p>
+            <button class="btn-view premium-modal-btn premium-modal-close">Entendido</button>
+        </div>
+    </div>
+
+    <script src="../js/api-config.js"></script>
+    <script src="../js/modal.js"></script>
+    <script src="../js/movies-loader.js"></script>
+</body>
+</html>

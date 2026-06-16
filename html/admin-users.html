@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Administrar Usuarios</title>
+    <link rel="stylesheet" href="../css/admin-users.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="top-nav">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>CineVerse</h1>
+                    <p>Panel de administración</p>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="home.html" class="btn btn-outline"><i class="fas fa-home"></i> Inicio</a>
+                <a href="add-movie.html" class="btn btn-outline"><i class="fas fa-plus-circle"></i> Agregar Película</a>
+                <a href="auth-login.html" class="btn btn-primary">Cerrar Sesión</a>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <section class="admin-header-card">
+                <span class="eyebrow">Administración</span>
+                <h2>Administrar Usuarios</h2>
+                <p>Gestiona las cuentas registradas, cambia el estado Premium y elimina usuarios cuando sea necesario.</p>
+            </section>
+
+            <section class="users-table-card">
+                <div id="statusMessage" class="status-message" role="status"></div>
+                <table class="users-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>Rol</th>
+                            <th>Premium</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <tr>
+                            <td colspan="6" class="table-empty">Cargando usuarios...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/api-config.js"></script>
+    <script src="../js/admin-users.js"></script>
+</body>
+</html>

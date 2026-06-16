@@ -1,0 +1,398 @@
+:root {
+    --bg-dark: #050b17;
+    --panel: rgba(8, 13, 26, 0.92);
+    --panel-border: rgba(0, 212, 255, 0.18);
+    --text-white: #f4f7ff;
+    --text-muted: #99a9c6;
+    --accent: #00d4ff;
+    --accent-strong: #1266c1;
+    --shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
+    --radius: 28px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, rgba(2, 8, 20, 0.85), rgba(2, 7, 15, 0.95)),
+                url('../html/Fondo.jpg') center center / cover no-repeat;
+    color: var(--text-white);
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.movie-view-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 32px 40px;
+}
+
+.top-nav {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto 28px;
+    padding: 20px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: rgba(8, 13, 24, 0.9);
+    border: 1px solid rgba(0, 212, 255, 0.14);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(16px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-icon {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.25), rgba(15, 58, 125, 0.55));
+    border: 1px solid rgba(0, 212, 255, 0.22);
+    color: var(--text-white);
+    font-size: 22px;
+}
+
+.brand-text h1 {
+    font-size: 22px;
+}
+
+.brand-text p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #00d4ff, #1266c1);
+    color: #071124;
+}
+
+.btn-secondary,
+.btn-outline {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-white);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.movie-view-main {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.movie-detail-card {
+    display: grid;
+    grid-template-columns: minmax(280px, 360px) 1fr;
+    gap: 22px;
+    padding: 18px;
+    background: rgba(7, 11, 24, 0.92);
+    border: 1px solid rgba(0, 212, 255, 0.12);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    align-items: start;
+}
+
+.movie-poster-panel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+    background: linear-gradient(180deg, rgba(0, 212, 255, 0.09), rgba(6, 14, 30, 0.96));
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    min-height: 420px;
+    max-height: 520px;
+    width: 100%;
+    max-width: 360px;
+    justify-self: start;
+}
+
+.movie-poster-panel img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.movie-detail-content {
+    display: grid;
+    gap: 14px;
+}
+
+.movie-detail-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.movie-detail-header .eyebrow,
+.playback-header .eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.movie-detail-header h1,
+.playback-header h2 {
+    font-size: 32px;
+    line-height: 1.08;
+    margin: 0;
+}
+
+.detail-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.movie-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.genre {
+    background: rgba(0, 212, 255, 0.12);
+    color: var(--accent);
+    border: 1px solid rgba(0, 212, 255, 0.24);
+}
+
+.classification {
+    background: rgba(255, 215, 0, 0.12);
+    color: #ffd700;
+    border: 1px solid rgba(255, 215, 0, 0.24);
+}
+
+.movie-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-white);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 700;
+}
+
+.movie-rating i {
+    color: #ffd700;
+}
+
+.movie-meta-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-muted);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 13px;
+}
+
+.movie-description-card {
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 26px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.movie-description-card h2 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: var(--accent);
+}
+
+.movie-description-card p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 15.7px;
+    max-width: 100%;
+}
+
+.movie-player-section {
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+.movie-player-panel {
+    width: 100%;
+    max-width: 1240px;
+    padding: 22px;
+    background: rgba(7, 11, 24, 0.92);
+    border: 1px solid rgba(0, 212, 255, 0.16);
+    border-radius: 32px;
+    box-shadow: 0 32px 90px rgba(0, 0, 0, 0.28);
+}
+
+.player-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.player-header h2 {
+    font-size: 26px;
+}
+
+.player-frame {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: 520px;
+    border-radius: 28px;
+    background: linear-gradient(180deg, rgba(5, 8, 18, 0.98), rgba(2, 4, 10, 0.98));
+    border: 1px solid rgba(0, 212, 255, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02), 0 26px 70px rgba(0, 0, 0, 0.28);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+    text-decoration: none;
+    color: inherit;
+    padding: 0;
+    overflow: hidden;
+}
+
+.player-frame:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 212, 255, 0.26);
+}
+
+.player-frame-inner {
+    width: 100%;
+    max-width: 960px;
+    padding: 32px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.player-icon {
+    width: 120px;
+    height: 120px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.32), rgba(20, 96, 190, 0.44));
+    color: #fff;
+    font-size: 44px;
+}
+
+.player-text {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+}
+
+.player-text strong {
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.player-text span {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+.player-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(0, 0, 0, 0.08), transparent 35%);
+    pointer-events: none;
+}
+
+@media (max-width: 980px) {
+    .movie-detail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-poster-panel img {
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 680px) {
+    .top-nav,
+    .movie-detail-card {
+        padding: 20px;
+    }
+
+    .movie-detail-header,
+    .player-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .player-frame {
+        min-height: 240px;
+        padding: 24px;
+    }
+
+    .player-frame-content {
+        gap: 18px;
+    }
+
+    .player-icon {
+        width: 100%;
+        height: 140px;
+    }
+}

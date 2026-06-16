@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Ver película</title>
+    <link rel="stylesheet" href="../css/movie-view.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="movie-view-container">
+        <header class="top-nav">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>CineVerse</h1>
+                    <p>Tu universo cinematográfico</p>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="home.html" class="btn btn-outline">Volver</a>
+                <a href="auth-login.html" class="btn btn-primary">Cerrar Sesión</a>
+            </div>
+        </header>
+
+        <main class="movie-view-main">
+            <section class="movie-detail-card">
+                <div class="movie-poster-panel">
+                    <img id="moviePoster" src="" alt="Poster película">
+                </div>
+                <div class="movie-detail-content">
+                    <div class="movie-detail-header">
+                        <div>
+                            <span class="eyebrow">Detalle de película</span>
+                            <h1 id="movieTitle">Cargando película...</h1>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="home.html" class="btn btn-secondary">Volver al inicio</a>
+                        </div>
+                    </div>
+
+                    <div class="movie-meta-row">
+                        <span class="badge genre" id="movieGenre">Género</span>
+                        <span class="badge classification" id="movieClassification">Estándar</span>
+                        <span class="movie-rating" id="movieRating"><i class="fas fa-star"></i> 0.0</span>
+                        <span class="movie-meta-pill" id="movieYear">Año</span>
+                        <span class="movie-meta-pill" id="movieDuration">Duración</span>
+                        <span class="movie-meta-pill" id="movieDirector">Director</span>
+                    </div>
+
+                    <div class="movie-description-card">
+                        <h2>Sinopsis</h2>
+                        <p id="movieDescription">Aquí aparecerá la descripción de la película.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="movie-player-section">
+                <div class="movie-player-panel">
+                    <div class="player-header">
+                        <span class="eyebrow">Reproductor</span>
+                        <h2>Trailer / vista previa</h2>
+                    </div>
+                    <a id="trailerLink" href="#" target="_blank" rel="noopener noreferrer" class="player-frame">
+                        <div class="player-frame-inner">
+                            <div class="player-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="player-text">
+                                <strong>Reproducir tráiler</strong>
+                                <span id="trailerLabel">Se abre en YouTube</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/api-config.js"></script>
+    <script src="../js/movie-view.js"></script>
+</body>
+</html>
